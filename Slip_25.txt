@@ -1,0 +1,56 @@
+SAVITRIBAI PHULE PUNE UNIVERSITY
+M.Sc. (Computer Application) Sem-III
+CA-605-MJP - MACHINE LEARNING PRACTICAL
+
+SLIP 25
+Q1 Linear regression on airline dataset
+Dataset: airline dataset
+WEKA steps:
+1. Load airline dataset and inspect its attributes.
+2. Select the numeric target field in the Class dropdown. Ordinary LinearRegression requires a numeric target.
+3. Open Classify → Choose → functions → LinearRegression.
+4. Choose the evaluation option specified by instructor and click Start.
+5. Record correlation coefficient, mean absolute error (MAE) and root mean squared error (RMSE).
+Output: Record correlation coefficient, MAE and RMSE. Linear regression predicts numeric values; classification accuracy is not the
+correct measure.
+Result: The practical is completed in WEKA. Write the actual result and numeric values observed in your run.
+Q2 Density-based clustering
+Dataset: dataset supplied by instructor
+WEKA steps:
+1. Load dataset; remove identifiers and scale numeric features if required.
+2. Check Tools → Package manager for DBSCAN; install the required package and restart WEKA if absent.
+3. Choose DBSCAN if specifically required; set epsilon and minPoints as instructed.
+4. Run clusterer and record cluster count, cluster sizes and noise/outlier count if available.
+5. If using MakeDensityBasedClusterer, state that it is a wrapper and not DBSCAN itself.
+Output: Record cluster count, cluster sizes, centroids/merge structure/noise count as available. Do not invent a confusion matrix.
+Result: The practical is completed in WEKA. Write the actual result and numeric values observed in your run.
+OR Q2 Decision tree classifier and evaluate
+Dataset: sample dataset such as iris.arff
+WEKA steps:
+1. Load sample dataset (e.g. iris.arff) and select target class.
+2. Open Classify → Choose → trees → J48.
+3. Choose 10-fold Cross-validation and click Start.
+4. Record accuracy and confusion matrix.
+5. Right-click result → Visualize tree and inspect decision rules.
+Output: Record correct/incorrect instances, accuracy, confusion matrix and class-wise precision/recall where applicable. For
+comparisons, use a table with each classifier and its measured accuracy.
+Result: The practical is completed in WEKA. Write the actual result and numeric values observed in your run.
+Viva preparation: Define the algorithm in this slip, explain its working principle and interpret the output you obtained.
+
+27
+Practical journal write-up template
+Aim: To implement [algorithm] on [dataset] using WEKA.
+Software: WEKA Explorer.
+Dataset: [filename], instances = __, attributes = __, class = __ (classification only).
+Algorithm/settings: [algorithm], [options], [evaluation method].
+Procedure: Write the numbered steps for the relevant slip.
+Output: Copy actual WEKA output: accuracy/confusion matrix, cluster sizes/centroids, association rules or regression errors as
+applicable.
+Result: The experiment was performed successfully using WEKA. The observed result was __.
+Important notes
+ For cancer.arff comparison, training-set accuracy is usually higher/optimistic because the model is tested on data it has already seen;
+cross-validation is a better generalization estimate.
+ For DBSCAN and instance selection, your WEKA installation may require a package from Tools → Package manager.
+ For sales and credit-card CSVs, remove identifier columns and scale numeric features before distance-based clustering.
+ For iris clustering, exclude the species/class label from cluster formation.
+ For regression, use MAE/RMSE/correlation rather than classification accuracy.

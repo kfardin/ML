@@ -1,0 +1,42 @@
+SAVITRIBAI PHULE PUNE UNIVERSITY
+M.Sc. (Computer Application) Sem-III
+CA-605-MJP - MACHINE LEARNING PRACTICAL
+
+SLIP 22
+Q1 KNN k=3 versus k=5
+Dataset: iris.arff
+WEKA steps:
+1. Load dataset and set correct Class attribute.
+2. Open Classify → Choose → lazy → IBk.
+3. Open options and set KNN = 3; choose 10-fold Cross-validation → Start.
+4. Record accuracy and confusion matrix.
+5. Edit IBk and set KNN = 5; keep all other settings unchanged → Start.
+6. Compare the two accuracies and explain the better result.
+Output: Record correct/incorrect instances, accuracy, confusion matrix and class-wise precision/recall where applicable. For
+comparisons, use a table with each classifier and its measured accuracy.
+Result: The practical is completed in WEKA. Write the actual result and numeric values observed in your run.
+Q2 C4.5 decision-tree classification
+Dataset: dataset supplied; iris.arff for practice
+WEKA steps:
+1. Load dataset in Preprocess and select the target Class attribute.
+2. Open Classify → Choose → trees → J48.
+3. Select 10-fold Cross-validation and click Start.
+4. Record accuracy and confusion matrix.
+5. In the Result list, right-click the J48 result → Visualize tree. Inspect root, branches and leaf nodes.
+Output: Record correct/incorrect instances, accuracy, confusion matrix and class-wise precision/recall where applicable. For
+comparisons, use a table with each classifier and its measured accuracy.
+Result: The practical is completed in WEKA. Write the actual result and numeric values observed in your run.
+OR Q2 J48 10-fold CV on cancer vs full training
+Dataset: cancer.arff
+WEKA steps:
+1. Load cancer.arff and select target Class attribute.
+2. Open Classify → Choose → trees → J48.
+3. Choose Cross-validation and set Folds = 10; click Start and record accuracy.
+4. Run J48 again but change Test options to Use training set; click Start and record training accuracy.
+5. Compare both. Training-set accuracy is usually optimistic because the model is tested on examples it has already seen.
+Output: Record correct/incorrect instances, accuracy, confusion matrix and class-wise precision/recall where applicable. For
+comparisons, use a table with each classifier and its measured accuracy.
+Result: The practical is completed in WEKA. Write the actual result and numeric values observed in your run.
+Viva preparation: Define the algorithm in this slip, explain its working principle and interpret the output you obtained.
+
+24

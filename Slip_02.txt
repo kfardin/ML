@@ -1,0 +1,40 @@
+SAVITRIBAI PHULE PUNE UNIVERSITY
+M.Sc. (Computer Application) Sem-III
+CA-605-MJP - MACHINE LEARNING PRACTICAL
+
+SLIP 2
+Q1 Neural Network + attribute selection and accuracy comparison
+Dataset: iris.arff
+WEKA steps:
+1. Load the named dataset in Preprocess and select the target Class attribute.
+2. Open Classify → Choose → functions → MultilayerPerceptron.
+3. Open options; retain defaults unless instructed. Note hiddenLayers, learningRate, momentum and trainingTime if changed.
+4. Select 10-fold Cross-validation and click Start.
+5. Record accuracy, confusion matrix, precision, recall and F-measure.
+Output: Record correct/incorrect instances, accuracy, confusion matrix and class-wise precision/recall where applicable. For
+comparisons, use a table with each classifier and its measured accuracy.
+Result: The practical is completed in WEKA. Write the actual result and numeric values observed in your run.
+Q2 Sales CSV K-Means / hierarchical clustering with elbow method
+Dataset: sales_data_sample.csv
+WEKA steps:
+1. Download sales_data_sample.csv from the Kaggle link printed in the slip; load it through Preprocess → Open file.
+2. Remove order/customer IDs and irrelevant text columns; handle missing values and select useful numeric fields.
+3. Apply Standardize or Normalize to numeric features.
+4. For K-Means, open Cluster → SimpleKMeans and run k=2,3,4,5,6 using identical data, distance and seed settings.
+5. Record comparable within-cluster error (WCSS/SSE) if WEKA exposes it; plot k against error and identify the elbow.
+6. For hierarchical alternative, use HierarchicalClusterer, set linkage/distance and interpret its merge hierarchy.
+Output: Record cluster count, cluster sizes, centroids/merge structure/noise count as available. Do not invent a confusion matrix.
+Result: The practical is completed in WEKA. Write the actual result and numeric values observed in your run.
+OR Q2 EM clustering
+Dataset: dataset supplied / iris.arff for practice
+WEKA steps:
+1. Load dataset in Preprocess. Do not use a known class label as an input feature for unsupervised clustering.
+2. Open Cluster → Choose → EM.
+3. Set requested number of clusters, or automatic selection if supported and required.
+4. Choose Use training set (unless instructed otherwise) and click Start.
+5. Record cluster count, cluster sizes and model output.
+Output: Record cluster count, cluster sizes, centroids/merge structure/noise count as available. Do not invent a confusion matrix.
+Result: The practical is completed in WEKA. Write the actual result and numeric values observed in your run.
+Viva preparation: Define the algorithm in this slip, explain its working principle and interpret the output you obtained.
+
+4

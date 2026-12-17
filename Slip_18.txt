@@ -1,0 +1,44 @@
+SAVITRIBAI PHULE PUNE UNIVERSITY
+M.Sc. (Computer Application) Sem-III
+CA-605-MJP - MACHINE LEARNING PRACTICAL
+
+SLIP 18
+Q1 Sales CSV clustering and elbow method
+Dataset: sales_data_sample.csv
+WEKA steps:
+1. Download sales_data_sample.csv from the Kaggle link printed in the slip; load it through Preprocess → Open file.
+2. Remove order/customer IDs and irrelevant text columns; handle missing values and select useful numeric fields.
+3. Apply Standardize or Normalize to numeric features.
+4. For K-Means, open Cluster → SimpleKMeans and run k=2,3,4,5,6 using identical data, distance and seed settings.
+5. Record comparable within-cluster error (WCSS/SSE) if WEKA exposes it; plot k against error and identify the elbow.
+6. For hierarchical alternative, use HierarchicalClusterer, set linkage/distance and interpret its merge hierarchy.
+Output: Record cluster count, cluster sizes, centroids/merge structure/noise count as available. Do not invent a confusion matrix.
+Result: The practical is completed in WEKA. Write the actual result and numeric values observed in your run.
+Q2 Attribute selection effect on Adult dataset
+Dataset: Adult dataset
+WEKA steps:
+1. Load the dataset and set its target Class attribute.
+2. Run baseline the classifier named in the question on the original data with 10-fold Cross-validation; record accuracy.
+3. Open Select attributes tab.
+4. Choose evaluator: InfoGainAttributeEval (ranking) or CfsSubsetEval (subset selection).
+5. Choose Ranker for InfoGainAttributeEval or BestFirst for CfsSubsetEval; click Start.
+6. Record selected/ranked attributes.
+7. Create reduced data using an attribute-selection filter or Remove filter, retaining selected features and the class.
+8. Run the same the classifier named in the question with the same evaluation setting; record and compare accuracy.
+Output: Record correct/incorrect instances, accuracy, confusion matrix and class-wise precision/recall where applicable. For
+comparisons, use a table with each classifier and its measured accuracy.
+Result: The practical is completed in WEKA. Write the actual result and numeric values observed in your run.
+OR Q2 Compare Naïve Bayes, C4.5 and Neural Network
+Dataset: one common dataset, e.g. iris.arff
+WEKA steps:
+1. Load one common dataset (e.g. iris.arff) and select the same target class for all models.
+2. Run NaiveBayes (Classify → bayes → NaiveBayes) with 10-fold CV; record accuracy.
+3. Run J48 (Classify → trees → J48) with the same folds; record accuracy.
+4. Run MultilayerPerceptron (Classify → functions → MultilayerPerceptron) with same folds; record accuracy.
+5. Create comparison table and identify the best measured result.
+Output: Record correct/incorrect instances, accuracy, confusion matrix and class-wise precision/recall where applicable. For
+comparisons, use a table with each classifier and its measured accuracy.
+Result: The practical is completed in WEKA. Write the actual result and numeric values observed in your run.
+Viva preparation: Define the algorithm in this slip, explain its working principle and interpret the output you obtained.
+
+20

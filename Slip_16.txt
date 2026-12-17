@@ -1,0 +1,40 @@
+SAVITRIBAI PHULE PUNE UNIVERSITY
+M.Sc. (Computer Application) Sem-III
+CA-605-MJP - MACHINE LEARNING PRACTICAL
+
+SLIP 16
+Q1 EM clustering; explain accuracy request
+Dataset: dataset supplied by instructor
+WEKA steps:
+1. Load dataset in Preprocess. Do not use a known class label as an input feature for unsupervised clustering.
+2. Open Cluster → Choose → EM.
+3. Set requested number of clusters, or automatic selection if supported and required.
+4. Choose Use training set (unless instructed otherwise) and click Start.
+5. Record cluster count, cluster sizes and model output.
+Output: Record cluster count, cluster sizes, centroids/merge structure/noise count as available. Do not invent a confusion matrix.
+Result: The practical is completed in WEKA. Write the actual result and numeric values observed in your run.
+Q2 Impact of instance selection on iris classification
+Dataset: iris.arff
+WEKA steps:
+1. Load iris.arff, set class and run baseline classifier (e.g. J48) with 10-fold Cross-validation.
+2. Record baseline accuracy and number of instances.
+3. Check Tools → Package manager for the instance-selection filter required by your course; install if needed.
+4. Apply the selected instance-selection method and record its exact name and retained row count.
+5. Run the same classifier using a consistent evaluation method and compare accuracy.
+Output: Record correct/incorrect instances, accuracy, confusion matrix and class-wise precision/recall where applicable. For
+comparisons, use a table with each classifier and its measured accuracy.
+Result: The practical is completed in WEKA. Write the actual result and numeric values observed in your run.
+OR Q2 Decision tree classifier and evaluation
+Dataset: sample dataset such as iris.arff
+WEKA steps:
+1. Load sample dataset (e.g. iris.arff) and select target class.
+2. Open Classify → Choose → trees → J48.
+3. Choose 10-fold Cross-validation and click Start.
+4. Record accuracy and confusion matrix.
+5. Right-click result → Visualize tree and inspect decision rules.
+Output: Record correct/incorrect instances, accuracy, confusion matrix and class-wise precision/recall where applicable. For
+comparisons, use a table with each classifier and its measured accuracy.
+Result: The practical is completed in WEKA. Write the actual result and numeric values observed in your run.
+Viva preparation: Define the algorithm in this slip, explain its working principle and interpret the output you obtained.
+
+18

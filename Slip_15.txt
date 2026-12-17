@@ -1,0 +1,41 @@
+SAVITRIBAI PHULE PUNE UNIVERSITY
+M.Sc. (Computer Application) Sem-III
+CA-605-MJP - MACHINE LEARNING PRACTICAL
+
+SLIP 15
+Q1 Random Forest classification
+Dataset: dataset supplied; iris.arff can be used for practice
+WEKA steps:
+1. Load dataset and set target Class attribute.
+2. Open Classify → Choose → trees → RandomForest.
+3. Keep default number of trees unless your teacher specifies a value.
+4. Select 10-fold Cross-validation and click Start.
+5. Record correctly/incorrectly classified instances, accuracy, confusion matrix and ROC area if shown.
+Output: Record correct/incorrect instances, accuracy, confusion matrix and class-wise precision/recall where applicable. For
+comparisons, use a table with each classifier and its measured accuracy.
+Result: The practical is completed in WEKA. Write the actual result and numeric values observed in your run.
+Q2 AdaBoost classification
+Dataset: dataset supplied by instructor
+WEKA steps:
+1. Load dataset and select target Class attribute.
+2. Open Classify → Choose → meta → AdaBoostM1.
+3. Select the required base classifier (e.g. DecisionStump or J48) if specified.
+4. Keep defaults or set iterations as instructed; choose 10-fold Cross-validation.
+5. Click Start and record accuracy and confusion matrix.
+Output: Record correct/incorrect instances, accuracy, confusion matrix and class-wise precision/recall where applicable. For
+comparisons, use a table with each classifier and its measured accuracy.
+Result: The practical is completed in WEKA. Write the actual result and numeric values observed in your run.
+OR Q2 SVM classification on heart disease data
+Dataset: heart disease dataset
+WEKA steps:
+1. Load dataset and select target Class attribute.
+2. Open Classify → Choose → functions → SMO.
+3. Keep default kernel unless the question/teacher specifies another kernel.
+4. Choose 10-fold Cross-validation and click Start.
+5. Record accuracy, confusion matrix, precision/recall and ROC area if available.
+Output: Record correct/incorrect instances, accuracy, confusion matrix and class-wise precision/recall where applicable. For
+comparisons, use a table with each classifier and its measured accuracy.
+Result: The practical is completed in WEKA. Write the actual result and numeric values observed in your run.
+Viva preparation: Define the algorithm in this slip, explain its working principle and interpret the output you obtained.
+
+17

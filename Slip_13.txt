@@ -1,0 +1,38 @@
+SAVITRIBAI PHULE PUNE UNIVERSITY
+M.Sc. (Computer Application) Sem-III
+CA-605-MJP - MACHINE LEARNING PRACTICAL
+
+SLIP 13
+Q1 Compare Random Forest and J48
+Dataset: iris.arff
+WEKA steps:
+1. Load iris.arff and select class/species as target.
+2. Run RandomForest (Classify → trees → RandomForest) with 10-fold CV; record accuracy/ROC.
+3. Run J48 (Classify → trees → J48) with same 10-fold CV; record accuracy/ROC.
+4. Compare results in a table; do not change dataset or evaluation option.
+Output: Record correct/incorrect instances, accuracy, confusion matrix and class-wise precision/recall where applicable. For
+comparisons, use a table with each classifier and its measured accuracy.
+Result: The practical is completed in WEKA. Write the actual result and numeric values observed in your run.
+Q2 Logistic regression classification
+Dataset: nominal-class dataset supplied by instructor
+WEKA steps:
+1. Load dataset and select a nominal target Class attribute.
+2. Open Classify → Choose → functions → Logistic.
+3. Choose 10-fold Cross-validation and click Start.
+4. Record accuracy, confusion matrix and ROC area if shown.
+Output: Record correct/incorrect instances, accuracy, confusion matrix and class-wise precision/recall where applicable. For
+comparisons, use a table with each classifier and its measured accuracy.
+Result: The practical is completed in WEKA. Write the actual result and numeric values observed in your run.
+OR Q2 Credit-card clustering with elbow method
+Dataset: CC GENERAL.csv
+WEKA steps:
+1. Download CC GENERAL.csv and load it in Preprocess.
+2. Remove customer ID; handle missing values using ReplaceMissingValues.
+3. Select relevant numeric spending/usage attributes and standardize/normalize them.
+4. Run SimpleKMeans for k=2,3,4,5,6 using identical settings; record comparable error if available.
+5. Plot k against error, choose the elbow, then run final model and record cluster sizes/centroids.
+Output: Record cluster count, cluster sizes, centroids/merge structure/noise count as available. Do not invent a confusion matrix.
+Result: The practical is completed in WEKA. Write the actual result and numeric values observed in your run.
+Viva preparation: Define the algorithm in this slip, explain its working principle and interpret the output you obtained.
+
+15

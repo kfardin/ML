@@ -1,0 +1,45 @@
+SAVITRIBAI PHULE PUNE UNIVERSITY
+M.Sc. (Computer Application) Sem-III
+CA-605-MJP - MACHINE LEARNING PRACTICAL
+
+SLIP 5
+Q1 Naïve Bayes + attribute selection and accuracy comparison
+Dataset: weather.nominal.arff; classifier = NaiveBayes
+WEKA steps:
+1. Load the dataset and set its target Class attribute.
+2. Run baseline NaiveBayes on the original data with 10-fold Cross-validation; record accuracy.
+3. Open Select attributes tab.
+4. Choose evaluator: InfoGainAttributeEval (ranking) or CfsSubsetEval (subset selection).
+5. Choose Ranker for InfoGainAttributeEval or BestFirst for CfsSubsetEval; click Start.
+6. Record selected/ranked attributes.
+7. Create reduced data using an attribute-selection filter or Remove filter, retaining selected features and the class.
+8. Run the same NaiveBayes with the same evaluation setting; record and compare accuracy.
+Output: Record correct/incorrect instances, accuracy, confusion matrix and class-wise precision/recall where applicable. For
+comparisons, use a table with each classifier and its measured accuracy.
+Result: The practical is completed in WEKA. Write the actual result and numeric values observed in your run.
+Q2 C4.5 decision tree + attribute and instance selection
+Dataset: iris.arff; run J48 baseline, then feature/instance selection
+WEKA steps:
+1. Load dataset and set target class.
+2. Run baseline J48 with 10-fold CV; record accuracy.
+3. Select features using Select attributes (InfoGainAttributeEval + Ranker or CfsSubsetEval + BestFirst).
+4. Create reduced dataset while retaining class attribute.
+5. Apply the required instance-selection filter/package; record retained rows.
+6. Run J48 on the processed data using the same evaluation protocol and compare.
+Output: Record correct/incorrect instances, accuracy, confusion matrix and class-wise precision/recall where applicable. For
+comparisons, use a table with each classifier and its measured accuracy.
+Result: The practical is completed in WEKA. Write the actual result and numeric values observed in your run.
+OR Q2 Neural Network classification
+Dataset: iris.arff
+WEKA steps:
+1. Load the named dataset in Preprocess and select the target Class attribute.
+2. Open Classify → Choose → functions → MultilayerPerceptron.
+3. Open options; retain defaults unless instructed. Note hiddenLayers, learningRate, momentum and trainingTime if changed.
+4. Select 10-fold Cross-validation and click Start.
+5. Record accuracy, confusion matrix, precision, recall and F-measure.
+Output: Record correct/incorrect instances, accuracy, confusion matrix and class-wise precision/recall where applicable. For
+comparisons, use a table with each classifier and its measured accuracy.
+Result: The practical is completed in WEKA. Write the actual result and numeric values observed in your run.
+Viva preparation: Define the algorithm in this slip, explain its working principle and interpret the output you obtained.
+
+7

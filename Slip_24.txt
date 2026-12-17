@@ -1,0 +1,39 @@
+SAVITRIBAI PHULE PUNE UNIVERSITY
+M.Sc. (Computer Application) Sem-III
+CA-605-MJP - MACHINE LEARNING PRACTICAL
+
+SLIP 24
+Q1 Compare Random Forest and J48
+Dataset: iris.arff
+WEKA steps:
+1. Load iris.arff and select class/species as target.
+2. Run RandomForest (Classify → trees → RandomForest) with 10-fold CV; record accuracy/ROC.
+3. Run J48 (Classify → trees → J48) with same 10-fold CV; record accuracy/ROC.
+4. Compare results in a table; do not change dataset or evaluation option.
+Output: Record correct/incorrect instances, accuracy, confusion matrix and class-wise precision/recall where applicable. For
+comparisons, use a table with each classifier and its measured accuracy.
+Result: The practical is completed in WEKA. Write the actual result and numeric values observed in your run.
+Q2 K-Means k=3 and find centroids
+Dataset: iris.arff
+WEKA steps:
+1. Load dataset. For iris, do not use class/species as an input feature; cluster only on the numeric measurements.
+2. Open Cluster → Choose → SimpleKMeans.
+3. Set numClusters = 3 if requested; keep seed and distance settings consistent.
+4. Choose Use training set and click Start.
+5. Record cluster sizes and centroid values from output.
+Output: Record cluster count, cluster sizes, centroids/merge structure/noise count as available. Do not invent a confusion matrix.
+Result: The practical is completed in WEKA. Write the actual result and numeric values observed in your run.
+OR Q2 Compare Naïve Bayes, C4.5 and Neural Network
+Dataset: one common dataset, e.g. iris.arff
+WEKA steps:
+1. Load one common dataset (e.g. iris.arff) and select the same target class for all models.
+2. Run NaiveBayes (Classify → bayes → NaiveBayes) with 10-fold CV; record accuracy.
+3. Run J48 (Classify → trees → J48) with the same folds; record accuracy.
+4. Run MultilayerPerceptron (Classify → functions → MultilayerPerceptron) with same folds; record accuracy.
+5. Create comparison table and identify the best measured result.
+Output: Record correct/incorrect instances, accuracy, confusion matrix and class-wise precision/recall where applicable. For
+comparisons, use a table with each classifier and its measured accuracy.
+Result: The practical is completed in WEKA. Write the actual result and numeric values observed in your run.
+Viva preparation: Define the algorithm in this slip, explain its working principle and interpret the output you obtained.
+
+26

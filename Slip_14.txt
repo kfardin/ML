@@ -1,0 +1,43 @@
+SAVITRIBAI PHULE PUNE UNIVERSITY
+M.Sc. (Computer Application) Sem-III
+CA-605-MJP - MACHINE LEARNING PRACTICAL
+
+SLIP 14
+Q1 Linear regression on airline dataset
+Dataset: airline dataset
+WEKA steps:
+1. Load airline dataset and inspect its attributes.
+2. Select the numeric target field in the Class dropdown. Ordinary LinearRegression requires a numeric target.
+3. Open Classify → Choose → functions → LinearRegression.
+4. Choose the evaluation option specified by instructor and click Start.
+5. Record correlation coefficient, mean absolute error (MAE) and root mean squared error (RMSE).
+Output: Record correlation coefficient, MAE and RMSE. Linear regression predicts numeric values; classification accuracy is not the
+correct measure.
+Result: The practical is completed in WEKA. Write the actual result and numeric values observed in your run.
+Q2 Naïve Bayes classification
+Dataset: weather.nominal.arff
+WEKA steps:
+1. WEKA → Explorer → Preprocess → Open file; load the named .arff dataset.
+2. Check attributes and instances. Select the target column in the Class dropdown.
+3. Open Classify → Choose → bayes → NaiveBayes.
+4. Under Test options choose Cross-validation and set Folds = 10 (unless the slip specifies otherwise).
+5. Click Start and wait for the result.
+6. Record correctly/incorrectly classified instances, accuracy, Detailed Accuracy By Class and Confusion Matrix.
+Output: Record correct/incorrect instances, accuracy, confusion matrix and class-wise precision/recall where applicable. For
+comparisons, use a table with each classifier and its measured accuracy.
+Result: The practical is completed in WEKA. Write the actual result and numeric values observed in your run.
+OR Q2 KNN classification on heart disease data
+Dataset: heart disease dataset
+WEKA steps:
+1. Load dataset and set correct Class attribute.
+2. Open Classify → Choose → lazy → IBk.
+3. Open options and set KNN = 3; choose 10-fold Cross-validation → Start.
+4. Record accuracy and confusion matrix.
+5. Edit IBk and set KNN = 5; keep all other settings unchanged → Start.
+6. Compare the two accuracies and explain the better result.
+Output: Record correct/incorrect instances, accuracy, confusion matrix and class-wise precision/recall where applicable. For
+comparisons, use a table with each classifier and its measured accuracy.
+Result: The practical is completed in WEKA. Write the actual result and numeric values observed in your run.
+Viva preparation: Define the algorithm in this slip, explain its working principle and interpret the output you obtained.
+
+16

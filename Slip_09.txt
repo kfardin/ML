@@ -1,0 +1,39 @@
+SAVITRIBAI PHULE PUNE UNIVERSITY
+M.Sc. (Computer Application) Sem-III
+CA-605-MJP - MACHINE LEARNING PRACTICAL
+
+SLIP 9
+Q1 J48 10-fold CV on cancer; compare training on full dataset
+Dataset: cancer.arff
+WEKA steps:
+1. Load cancer.arff and select target Class attribute.
+2. Open Classify → Choose → trees → J48.
+3. Choose Cross-validation and set Folds = 10; click Start and record accuracy.
+4. Run J48 again but change Test options to Use training set; click Start and record training accuracy.
+5. Compare both. Training-set accuracy is usually optimistic because the model is tested on examples it has already seen.
+Output: Record correct/incorrect instances, accuracy, confusion matrix and class-wise precision/recall where applicable. For
+comparisons, use a table with each classifier and its measured accuracy.
+Result: The practical is completed in WEKA. Write the actual result and numeric values observed in your run.
+Q2 Compare Random Forest and J48
+Dataset: iris.arff
+WEKA steps:
+1. Load iris.arff and select class/species as target.
+2. Run RandomForest (Classify → trees → RandomForest) with 10-fold CV; record accuracy/ROC.
+3. Run J48 (Classify → trees → J48) with same 10-fold CV; record accuracy/ROC.
+4. Compare results in a table; do not change dataset or evaluation option.
+Output: Record correct/incorrect instances, accuracy, confusion matrix and class-wise precision/recall where applicable. For
+comparisons, use a table with each classifier and its measured accuracy.
+Result: The practical is completed in WEKA. Write the actual result and numeric values observed in your run.
+OR Q2 K-Means k=3; find centroids
+Dataset: iris.arff
+WEKA steps:
+1. Load dataset. For iris, do not use class/species as an input feature; cluster only on the numeric measurements.
+2. Open Cluster → Choose → SimpleKMeans.
+3. Set numClusters = 3 if requested; keep seed and distance settings consistent.
+4. Choose Use training set and click Start.
+5. Record cluster sizes and centroid values from output.
+Output: Record cluster count, cluster sizes, centroids/merge structure/noise count as available. Do not invent a confusion matrix.
+Result: The practical is completed in WEKA. Write the actual result and numeric values observed in your run.
+Viva preparation: Define the algorithm in this slip, explain its working principle and interpret the output you obtained.
+
+11

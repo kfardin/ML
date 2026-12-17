@@ -1,0 +1,38 @@
+SAVITRIBAI PHULE PUNE UNIVERSITY
+M.Sc. (Computer Application) Sem-III
+CA-605-MJP - MACHINE LEARNING PRACTICAL
+
+SLIP 7
+Q1 Find and replace missing values
+Dataset: weather.arff
+WEKA steps:
+1. Open Preprocess → Open file → weather.arff.
+2. Inspect attribute summaries and note missing-value counts.
+3. Open Filter → Choose → unsupervised → attribute → ReplaceMissingValues.
+4. Click Apply.
+5. Inspect summaries again and record before/after missing counts.
+Output: Record the before/after statistics, plot observations, ROC/AUC or model-save location/details requested.
+Result: The practical is completed in WEKA. Write the actual result and numeric values observed in your run.
+Q2 Normalize iris features between 0 and 1; compare statistics
+Dataset: iris.arff
+WEKA steps:
+1. Open Preprocess → Open file → iris.arff.
+2. Select one numeric feature (e.g. petal length); record min, max, mean and standard deviation.
+3. Open Filter → Choose → unsupervised → attribute → Normalize.
+4. Keep default range 0 to 1 and click Apply.
+5. Select the same feature and record its new statistics; compare.
+Output: Record the before/after statistics, plot observations, ROC/AUC or model-save location/details requested.
+Result: The practical is completed in WEKA. Write the actual result and numeric values observed in your run.
+OR Q2 Apriori association rules
+Dataset: weather.nominal.arff
+WEKA steps:
+1. Load the named nominal dataset in Preprocess.
+2. Open Associate → Choose → Apriori.
+3. Open options and set minimum support/confidence as instructed; for the support-comparison question set minimum support to 0.5.
+4. Click Start and record the top three rules with support and confidence.
+5. If asked to compare support, rerun with the original/default support and compare the number of rules.
+Output: Write top three rules in X → Y form, with support and confidence. Explain each rule in plain language.
+Result: The practical is completed in WEKA. Write the actual result and numeric values observed in your run.
+Viva preparation: Define the algorithm in this slip, explain its working principle and interpret the output you obtained.
+
+9

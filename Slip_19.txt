@@ -1,0 +1,41 @@
+SAVITRIBAI PHULE PUNE UNIVERSITY
+M.Sc. (Computer Application) Sem-III
+CA-605-MJP - MACHINE LEARNING PRACTICAL
+
+SLIP 19
+Q1 Hierarchical clustering on sales CSV with elbow method
+Dataset: sales_data_sample.csv; use HierarchicalClusterer for final clustering
+WEKA steps:
+1. Download sales_data_sample.csv from the Kaggle link printed in the slip; load it through Preprocess → Open file.
+2. Remove order/customer IDs and irrelevant text columns; handle missing values and select useful numeric fields.
+3. Apply Standardize or Normalize to numeric features.
+4. For K-Means, open Cluster → SimpleKMeans and run k=2,3,4,5,6 using identical data, distance and seed settings.
+5. Record comparable within-cluster error (WCSS/SSE) if WEKA exposes it; plot k against error and identify the elbow.
+6. For this slip's hierarchical option, run HierarchicalClusterer, specify linkage/distance and interpret merge hierarchy. Elbow/WCSS is
+most commonly used with K-Means; do not label K-Means SSE as a hierarchical score.
+Output: Record cluster count, cluster sizes, centroids/merge structure/noise count as available. Do not invent a confusion matrix.
+Result: The practical is completed in WEKA. Write the actual result and numeric values observed in your run.
+Q2 Apriori top 3 rules and confidence
+Dataset: weather.nominal.arff
+WEKA steps:
+1. Load the named nominal dataset in Preprocess.
+2. Open Associate → Choose → Apriori.
+3. Open options and set minimum support/confidence as instructed; for the support-comparison question set minimum support to 0.5.
+4. Click Start and record the top three rules with support and confidence.
+5. If asked to compare support, rerun with the original/default support and compare the number of rules.
+Output: Write top three rules in X → Y form, with support and confidence. Explain each rule in plain language.
+Result: The practical is completed in WEKA. Write the actual result and numeric values observed in your run.
+OR Q2 J48 10-fold CV on cancer vs full training
+Dataset: cancer.arff
+WEKA steps:
+1. Load cancer.arff and select target Class attribute.
+2. Open Classify → Choose → trees → J48.
+3. Choose Cross-validation and set Folds = 10; click Start and record accuracy.
+4. Run J48 again but change Test options to Use training set; click Start and record training accuracy.
+5. Compare both. Training-set accuracy is usually optimistic because the model is tested on examples it has already seen.
+Output: Record correct/incorrect instances, accuracy, confusion matrix and class-wise precision/recall where applicable. For
+comparisons, use a table with each classifier and its measured accuracy.
+Result: The practical is completed in WEKA. Write the actual result and numeric values observed in your run.
+Viva preparation: Define the algorithm in this slip, explain its working principle and interpret the output you obtained.
+
+21
